@@ -29,7 +29,7 @@ repos:
         files: ^renovate.json5$
         language: python
         additional_dependencies:
-          - pyjson5==2.0.1
+          - pyjson5==2.1.0
 
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
     rev: v1.29.0
